@@ -1,0 +1,6 @@
+*.class
+build/
+installer/
+.vscode/
+.DS_Store
+Thumbs.db
